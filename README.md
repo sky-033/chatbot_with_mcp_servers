@@ -1,6 +1,6 @@
-# MCP Chatbot (CampusX Video Project + DSA-Tracker + Gemini)
+# MCP Chatbot
 
-Implementation of the **CampusX** tutorial *"How to build MCP Clients | MCP Trilogy"* (`https://youtu.be/o4ajsc-tSBc`), adapted to use **Google Gemini** (`ChatGoogleGenerativeAI`), a working local **FastMCP Math Server**, and the additional remote **DSA-tracker** MCP server.
+A multi-server MCP client and Streamlit chatbot powered by **Google Gemini** (`ChatGoogleGenerativeAI`), connecting to local and remote Model Context Protocol (MCP) servers including a local **FastMCP Math Server**, remote **Expense Tracker**, remote **DSA-tracker**, and local **Manim** animation server.
 
 ## Project Structure
 
@@ -16,7 +16,7 @@ Implementation of the **CampusX** tutorial *"How to build MCP Clients | MCP Tril
 | `math` | `stdio` | Local `math_server.py` |
 | `expense` | `streamable_http` | `https://splendid-gold-dingo.fastmcp.app/mcp` |
 | `DSA-tracker` | `streamable_http` | `https://convinced-cyan-harrier.fastmcp.app/mcp` |
-| `manim-server` | `stdio` (optional, commented out) | Local `manim-mcp-server` if you install Manim |
+| `manim-server` | `stdio` | Local `manim-mcp-server` (`C:\Users\sujal\manim-mcp-server\src\manim_server.py`) |
 
 ## Quick Start
 
